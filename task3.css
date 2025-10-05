@@ -1,0 +1,66 @@
+* {
+  padding: 0px;
+  margin: 0px;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+}
+body {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: #1a1a2e;
+  color: #fff;
+  font-family: Arial, sans-serif;
+}
+
+h1 {
+  margin-top: 20px;
+  margin-bottom: 2rem;
+  text-align: center;
+  font-size: 55px;
+}
+
+#player {
+  text-align: center;
+  font-size: 30px;
+  margin-top: 20px;
+  color: antiquewhite;
+  margin-bottom: 10px;
+}
+
+#box {
+  margin-top: 17px;
+}
+
+.tic-tac-toe {
+  height: 120px;
+  width: 120px;
+  border-width: thick;
+  border-color: #7d7d79;
+  cursor: pointer;
+  font-size: xxx-large;
+  color: white;
+}
+
+#edit {
+  margin-right: 20px;
+}
+
+.button {
+  text-align: center;
+  height: 50px;
+  width: 152px;
+  font-size: large;
+  border-radius: 15px;
+  background-color: #ff7b07;
+  color: white;
+  border-width: 2px;
+  border-color: #717171;
+  margin-top: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.button:hover {
+  background: #fe9c47dc;
+}
